@@ -1,4 +1,5 @@
 # Shopify Storefront MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/QuentinCody/shopify-storefront-mcp-server)](https://archestra.ai/mcp-catalog/quentincody__shopify-storefront-mcp-server)
 
 This server provides access to the Shopify Storefront API via MCP, allowing AI assistants to query and interact with your Shopify store data.
 
